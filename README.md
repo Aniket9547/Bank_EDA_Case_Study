@@ -1,74 +1,27 @@
-🏦 Bank EDA Case Study
- Project Overview
+# Bank clients: who borrows and who saves?
 
-The Bank EDA Case Study focuses on performing Exploratory Data Analysis (EDA) on banking customer data to identify trends, patterns, and potential risk factors. The objective is to generate actionable insights that help in understanding customer behavior, loan distribution, and credit risk.
+A Power BI case study on 3,000 clients of a bank, with loans, deposits, income and the kind of relationship.
 
- Objectives
+![Private Bank clients hold 46% of all loans](insights.png)
 
-Perform data cleaning and preprocessing
+## What I found
 
-Analyze customer demographics and financial attributes
+| Question | Answer from the data |
+|---|---|
+| Who holds the loans? | Private Bank clients, 814 million of 1.77 billion, or **46%** |
+| How large are deposits and loans on average? | 672K in deposits and 591K in loans for each client |
+| What goes with high deposits? | Checking accounts (correlation **0.84**) and saving accounts (0.75) |
+| Does income explain the loans? | Only weakly: 0.33 |
+| Do older clients save more? | No. The correlation between age and deposits is -0.01 |
 
-Identify factors affecting loan approval and default risk
+## How it is built
 
-Visualize trends using statistical and graphical methods
+- **Power BI:** the dashboard, in [`Banking powerBI.pbix`](Banking%20powerBI.pbix)
+- **Data model:** `banking-clients.csv` as the main table, linked to `gender.csv`, `banking-realtionships.csv` and `investment-advisiors.csv`
+- **Report:** `Banking Report.docx`
 
-Provide data-driven insights for better decision-making
+**Limits:** the data has a risk weighting for each client but no defaults, so it cannot say who fails to pay back.
 
-🗂️ Dataset Description
+---
 
-The dataset contains customer-related banking information such as:
-
-Customer ID
-
-Age, Gender, Income
-
-Loan Amount
-
-Credit Score
-
-Loan Status (Approved/Rejected/Default)
-
-Account and Transaction details
-
-🛠️ Tools & Technologies Used
-
-Python
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-Jupyter Notebook
-
-(Optional) Excel / Power BI
-
-🔎 Key Steps Performed
-
-Data Loading
-
-Data Cleaning (handling missing values, duplicates)
-
-Exploratory Data Analysis
-
-Data Visualization
-
-Insight Generation
-
-📊 Key Insights
-
-Identified correlation between income and loan approval
-
-Observed patterns in credit score vs default rate
-
-Analyzed customer segmentation based on demographics
-
-Highlighted risk factors influencing loan defaults
-
- Conclusion
-
-This project demonstrates how Exploratory Data Analysis can uncover meaningful patterns in banking data, supporting improved risk assessment and strategic decision-making.
+Made by [Aniket Banerjee](https://github.com/Aniket9547). Data Analyst, Kolkata.
